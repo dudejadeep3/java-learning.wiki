@@ -1,3 +1,3 @@
 ## Index
 
-* [Annotations](Annotations/index)
+* [Annotations](annotation-basics)
